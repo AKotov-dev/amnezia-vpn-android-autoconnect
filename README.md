@@ -42,8 +42,8 @@ let x=$(adb shell wm size | awk -F'[: x]+' '{print $3}')/2; let y=$(adb shell wm
 ---
 
 ### Расчёт координат кнопки для нажатия с помощью ИИ (Gemini, ChatGPT, etc.)
-1. Подключаемся к приставке или смартфону через ADBManager
-2. Даём ИИ реальный размер экрана, который узнаём через adb:
+1. Подключаемся к приставке или смартфону через [ADBManager](https://github.com/AKotov-dev/adbmanager)
+2. Даём ИИ реальный размер экрана, который узнаём в терминале через `adb`:
    ```
    > adb shell wm size
    Physical size: 1280x720
